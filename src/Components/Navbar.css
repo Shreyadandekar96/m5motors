@@ -1,0 +1,60 @@
+.navbar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:1000;
+}
+
+/* Brand name */
+.navbar-brand {
+  font-size: 34px;
+  font-weight: bold;
+  color: white !important;
+  letter-spacing: 3px;
+  font-family: 'Playfair Display', serif;
+font-style: italic;
+padding-left: 70px;
+
+}
+
+/* Navbar links */
+.nav-link{
+  color:white !important;   /* change link color */
+  font-weight:500;
+  
+}
+
+/* Hover effect */
+.nav-link:hover{
+  color:#ff6f00 !important;
+}
+
+/* Active page link */
+.nav-link.active{
+  color:#ff6f00 !important;
+  font-weight:600;
+}
+.cart-icon{
+  font-size:18px;
+  margin-left:15px;
+}
+
+
+/* Search input */
+.form-control {
+  border-radius: 20px;
+  padding: 6px 15px;
+}
+
+/* Search button */
+.btn {
+  border-radius: 20px;
+  padding: 6px 15px;
+}
+
+/* Optional hover effect */
+.btn:hover {
+  background-color: white;
+  color: black;
+}

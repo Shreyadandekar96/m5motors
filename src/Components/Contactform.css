@@ -1,0 +1,55 @@
+/* Contact Section */
+.contact {
+  padding: 80px 20px;
+  background-color: #f7f7f7;
+  text-align: center;
+}
+
+/* Title */
+.contact-title {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* Form container */
+.contact-form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Input fields */
+.contact-input,
+.contact-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+}
+
+/* Focus effect */
+.contact-input:focus,
+.contact-textarea:focus {
+  border-color: #000;
+}
+
+/* Button */
+.contact-btn {
+  padding: 12px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.contact-btn:hover {
+  background-color: #333;
+}

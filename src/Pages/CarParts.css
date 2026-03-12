@@ -1,0 +1,129 @@
+
+/* Navbar style for this page */
+.navbar{
+  background-color:#111 !important;
+}
+
+.navbar-brand{
+  color:white !important;
+  font-weight:600;
+}
+
+.navbar input{
+  border-radius:5px;
+}
+
+.navbar button{
+  border-color:white;
+  color:white;
+}
+
+
+
+
+
+
+
+
+
+.explore-container{
+  text-align: center;
+  font-size: 40px;
+  font-weight: 700;
+  margin: 60px 0;
+  color: #111;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  position: relative;
+}
+
+/* underline effect */
+.explore-container::after{
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: #ff9800;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+
+
+
+.car-section{
+  padding:120px 60px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.car-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:60px;
+  margin-bottom:80px;
+}
+
+/* reverse layout */
+.car-row.reverse{
+  flex-direction:row-reverse;
+}
+
+.text-content{
+  flex:1;
+}
+
+.text-content h2{
+  font-size:34px;
+  margin-bottom:15px;
+}
+
+.text-content p{
+  font-size:18px;
+  color:#555;
+  margin-bottom:20px;
+}
+
+.text-content button{
+  padding:10px 20px;
+  border:none;
+  background:#111;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.text-content button:hover{
+  background:#ff9800;
+}
+
+.image-content{
+  flex:1;
+}
+
+.image-content img{
+  width:100%;
+  max-width:450px;
+  height:300px;
+  object-fit:cover;
+  border-radius:10px;
+  transition:transform 0.6s;
+}
+
+/* flip effect */
+.image-content img:hover{
+  transform:rotateY(180deg);
+}
+
+/* mobile */
+@media (max-width:900px){
+  .car-row{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .car-row.reverse{
+    flex-direction:column;
+  }
+}
