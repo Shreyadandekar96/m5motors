@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/m5motors/static/css/main.b028255d.css",
-    "main.js": "/m5motors/static/js/main.2af42de3.js",
+    "main.js": "/m5motors/static/js/main.05d1202e.js",
     "static/js/453.7510309b.chunk.js": "/m5motors/static/js/453.7510309b.chunk.js",
     "static/media/bmw2.jpg": "/m5motors/static/media/bmw2.03bf0f5e1153fa056c92.jpg",
     "static/media/bmw3.jpg": "/m5motors/static/media/bmw3.e9d80a134adeec7f0d61.jpg",
@@ -17,11 +17,11 @@
     "static/media/bootstrap-icons.woff2?": "/m5motors/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
     "index.html": "/m5motors/index.html",
     "main.b028255d.css.map": "/m5motors/static/css/main.b028255d.css.map",
-    "main.2af42de3.js.map": "/m5motors/static/js/main.2af42de3.js.map",
+    "main.05d1202e.js.map": "/m5motors/static/js/main.05d1202e.js.map",
     "453.7510309b.chunk.js.map": "/m5motors/static/js/453.7510309b.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.b028255d.css",
-    "static/js/main.2af42de3.js"
+    "static/js/main.05d1202e.js"
   ]
 }
