@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/m5motors/static/css/main.b028255d.css",
+    "main.js": "/m5motors/static/js/main.2af42de3.js",
+    "static/js/453.7510309b.chunk.js": "/m5motors/static/js/453.7510309b.chunk.js",
+    "static/media/bmw2.jpg": "/m5motors/static/media/bmw2.03bf0f5e1153fa056c92.jpg",
+    "static/media/bmw3.jpg": "/m5motors/static/media/bmw3.e9d80a134adeec7f0d61.jpg",
+    "static/media/bmw1.jpg": "/m5motors/static/media/bmw1.732ca659bc9f16c064c8.jpg",
+    "static/media/bmw4.jpg": "/m5motors/static/media/bmw4.a7f78384eb3b87771f28.jpg",
+    "static/media/car3.jpg": "/m5motors/static/media/car3.da1ce662015269dc5f2e.jpg",
+    "static/media/car2.jpg": "/m5motors/static/media/car2.114e6c8a5c3e04d2432f.jpg",
+    "static/media/logo1.png": "/m5motors/static/media/logo1.7dd598d6e2dc7993f77e.png",
+    "static/media/bmw5.jpg": "/m5motors/static/media/bmw5.2f9f0a49dfed5bd0794d.jpg",
+    "static/media/hero.jpg": "/m5motors/static/media/hero.5f6bd440e850b96af199.jpg",
+    "static/media/car1.jpg": "/m5motors/static/media/car1.12737b47959707b85628.jpg",
+    "static/media/bootstrap-icons.woff?": "/m5motors/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/m5motors/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "index.html": "/m5motors/index.html",
+    "main.b028255d.css.map": "/m5motors/static/css/main.b028255d.css.map",
+    "main.2af42de3.js.map": "/m5motors/static/js/main.2af42de3.js.map",
+    "453.7510309b.chunk.js.map": "/m5motors/static/js/453.7510309b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b028255d.css",
+    "static/js/main.2af42de3.js"
+  ]
+}
